@@ -33,6 +33,7 @@ kotlin {
 
 java {
     withSourcesJar()
+    withJavadocJar()
 }
 
 tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
@@ -66,8 +67,15 @@ publishing {
                         url.set("https://opensource.org/licenses/MIT")
                     }
                 }
+                developers {
+                    developer {
+                        name.set("PaySafe")
+                        url.set("https://paysafe.co.tz")
+                    }
+                }
                 scm {
                     url.set("https://github.com/AmDev255/paysafe-kotlin")
+                    connection.set("scm:git:https://github.com/AmDev255/paysafe-kotlin.git")
                 }
             }
         }
