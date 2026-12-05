@@ -1,0 +1,7 @@
+.gradle/
+build/
+.env
+*.iml
+.idea/
+.gradle-home/
+.kotlin/
